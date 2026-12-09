@@ -1,0 +1,33 @@
+name: 💡 新功能许愿 / Feature Request
+description: 分享你的脑洞想法、希望新增的样式/功能或体验优化建议
+title: "[许愿] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: 关联产品 / App or Tool
+      options:
+        - Mamo 码萌
+        - Mako 帧萌
+        - RosyRead
+        - RosyPlay
+        - Rosy Tools 网页小工具
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你想要什么功能或改进？ / What would you like to see?
+      description: 越具体越好：比如想要的胶带/相纸样式、排版手势、快捷操作或界面细节。
+      placeholder: 例如：希望在 Mamo 中增加一款…… / It would be lovely to have...
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 常见使用场景（可选） / Use case (optional)
+      description: 平时在什么场景下最需要这个功能？
+    validations:
+      required: false

@@ -1,0 +1,36 @@
+name: 🐛 问题与 Bug 反馈 / Bug Report
+description: 反馈闪退、排版异常、导出问题或任何奇怪的小 Bug
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **隐私提示 / Privacy Note**：GitHub Issues 公开可见，上传截图前请先遮挡手机号、个人邮箱、家庭住址或私有服务器地址（推荐先用 Mamo 码萌处理）。如有私密信息，也可直接发送邮件至 `llovely.app@gmail.com`。
+  - type: dropdown
+    id: app
+    attributes:
+      label: 关联产品 / App or Tool
+      options:
+        - Mamo 码萌
+        - Mako 帧萌
+        - RosyRead
+        - RosyPlay
+        - Rosy Tools 网页小工具
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号与系统版本 / Device & OS Version
+      placeholder: 例如：iPhone 17 Pro Max / iOS 26.2，或 macOS Chrome 浏览器
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 问题现象与复现步骤 / What happened & steps to reproduce
+      description: 请简单描述如何触发问题，以及实际结果与预期差异。
+    validations:
+      required: true
