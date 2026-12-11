@@ -10,9 +10,9 @@ Welcome to the official **Rosy Lovely** issue tracker for bug reports, feature w
 ## 快速入口 / Quick Links
 
 - **提交新反馈或许愿 / Submit Feedback or Bug Report**：[前往提交 Issue / New Issue](https://github.com/mango0114/rosylovely-feedback/issues/new/choose)
-- **Rosy Lovely 官网 / Official Website**：https://rosylovely.com/
-- **免费离线网页小工具 / Offline Web Tools**：https://tools.rosylovely.com/
-- **技术支持与常见问题 / Support & FAQ**：https://rosylovely.com/support/
+- **Rosy Lovely 官网 / Official Website**：https://rosylovely.com/（国区上架备案中暂离线 · 备用官网：https://app.rose999.ccwu.cc/）
+- **免费离线网页小工具 / Offline Web Tools**：https://tools.rosylovely.com/（备用：https://tools.rose999.ccwu.cc/）
+- **技术支持与常见问题 / Support & FAQ**：https://app.rose999.ccwu.cc/support/（原链：https://rosylovely.com/support/）
 - **官方联系邮箱 / Email**：`llovely.app@gmail.com`
 
 ## 覆盖产品 / Supported Apps & Tools
