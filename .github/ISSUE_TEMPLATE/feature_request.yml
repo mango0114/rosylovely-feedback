@@ -8,6 +8,8 @@ body:
     attributes:
       label: 关联产品 / App or Tool
       options:
+        - Rosy (macOS)
+        - RosyFan (macOS / Windows)
         - Mamo 码萌
         - Mako 帧萌
         - RosyRead
