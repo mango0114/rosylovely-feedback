@@ -10,7 +10,7 @@ Welcome to the official **Rosy Lovely** issue tracker for bug reports, feature w
 ## 快速入口 / Quick Links
 
 - **最新公测下载（Rosy v2.3.0 Release）**：[Rosy v2.3.0 (Build 23) · macOS 公证 DMG 下载](https://github.com/mango0114/rosylovely-feedback/releases/tag/rosy-v2.3.0)
-- **Rosy 精选 21 声线库（BYOK 免费语音包）**：https://app.rose999.ccwu.cc/voices/
+- **Rosy / RosyRead 推荐 21 条真人音色声线包（一键导入 JSON）**：[GitHub 声线包 JSON](https://github.com/mango0114/rosylovely-feedback/blob/main/voices/rosy-21-voices.json)（[Raw 直链](https://raw.githubusercontent.com/mango0114/rosylovely-feedback/main/voices/rosy-21-voices.json) ｜ [网页可视化预览与单条复制](https://app.rose999.ccwu.cc/voices/)）
 - **提交新反馈或许愿 / Submit Feedback or Bug Report**：[前往提交 Issue / New Issue](https://github.com/mango0114/rosylovely-feedback/issues/new/choose)
 - **Rosy Lovely 官网 / Official Website**：https://rosylovely.com/（备案过渡镜像：https://app.rose999.ccwu.cc/）
 - **免费离线网页小工具 / Offline Web Tools**：https://tools.rosylovely.com/（备用：https://tools.rose999.ccwu.cc/）
