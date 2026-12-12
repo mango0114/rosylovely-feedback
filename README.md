@@ -21,7 +21,7 @@ Welcome to the official **Rosy Lovely** issue tracker for bug reports, feature w
 
 | 产品 / Product | 定位简介 / Overview | 产品页 / Page |
 | :--- | :--- | :--- |
-| **Rosy** | macOS 14+ Apple Silicon 原生（M1–M6+）· 截图滚轮圆角标注 / Mamo 打码 / 离线双粘贴剪贴板 / 防休眠·清洁锁·长按 ⌘Q / 护眼与 60 句台词桌面小人（免费公测至 2027-01-12） | https://app.rose999.ccwu.cc/apps/rosy/ |
+| **Rosy** | 持续迭代桌面效率工具箱 · 目前支持 Mac M 系列芯片（M1–M6+ · macOS 14+），后续开放 Windows · 截图滚轮圆角标注 / Mamo 打码 / 离线剪贴板 / 防休眠·清洁锁·长按 ⌘Q / 60 句台词桌面小人（免费公测至 2027-01-12） | https://app.rose999.ccwu.cc/apps/rosy/ |
 | **RosyFan** | macOS / Windows 独立风扇温控与硬件监控、传感器探测与自定义风扇曲线 | https://app.rose999.ccwu.cc/apps/rosyfan/ |
 | **Mamo 码萌** | 56 款高定手绘图案、24 款和纸胶带、软萌挡脸贴纸，100% 本地离线图片与录屏打码 | https://app.rose999.ccwu.cc/apps/mamo/ |
 | **Mako 帧萌** | 真正会动且保留声音的 Live Photo 实况拍立得相纸框，自动印制真实相机 EXIF 铭牌 | https://app.rose999.ccwu.cc/apps/mako/ |
